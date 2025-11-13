@@ -1,0 +1,13 @@
+project_id = "gektevcohkeehvivaykp"
+
+[functions.list-users]
+verify_jwt = false
+
+[functions.create-user]
+verify_jwt = false
+
+[functions.update-user]
+verify_jwt = false
+
+[functions.delete-user]
+verify_jwt = false
